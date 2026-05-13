@@ -1,0 +1,99 @@
+export default function LovePage() {
+  const photos = [
+    "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=1200&auto=format&fit=crop"
+  ];
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-pink-200 via-rose-100 to-white text-gray-800 overflow-hidden">
+      <div className="fixed inset-0 pointer-events-none opacity-20 text-4xl">
+        <div className="absolute top-10 left-10 animate-bounce">❤️</div>
+        <div className="absolute top-40 right-10 animate-pulse">💖</div>
+        <div className="absolute bottom-20 left-20 animate-bounce">💕</div>
+        <div className="absolute bottom-40 right-16 animate-pulse">❤️</div>
+      </div>
+
+      <div className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+        <div className="bg-white/80 backdrop-blur-md shadow-2xl rounded-3xl p-5 md:p-10 border border-pink-200">
+          <h1 className="text-3xl md:text-6xl font-bold text-center text-rose-600 leading-tight animate-pulse">
+            ❤️ Para o Amor da Minha Vida ❤️
+          </h1>
+
+          <p className="mt-6 text-base md:text-xl leading-8 text-center text-gray-700">
+            Desde que você entrou na minha vida, tudo ficou mais bonito.
+            Você é minha luz nos dias difíceis, a paz que acalma meu coração
+            e a pessoa que dá sentido para tudo ao meu redor.
+            Sem você eu me sinto perdido, mas ao seu lado eu encontro meu lugar no mundo.
+          </p>
+
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+            {photos.map((photo, index) => (
+              <img
+                key={index}
+                src={photo}
+                alt="amor"
+                className="rounded-2xl h-56 md:h-72 w-full object-cover shadow-lg hover:scale-105 transition duration-300"
+              />
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-10">
+            <div className="bg-rose-100 rounded-3xl p-6 shadow-md hover:scale-105 transition duration-300">
+              <h2 className="text-2xl font-bold text-rose-600 mb-4">
+                ✨ O que eu amo em você
+              </h2>
+
+              <ul className="space-y-3 text-base md:text-lg">
+                <li>💗 Seu sorriso lindo</li>
+                <li>💗 Seu jeito carinhoso</li>
+                <li>💗 Como você ilumina minha vida</li>
+                <li>💗 Os momentos ao seu lado</li>
+                <li>💗 O jeito que você cuida de mim</li>
+              </ul>
+            </div>
+
+            <div className="bg-pink-100 rounded-3xl p-6 shadow-md hover:scale-105 transition duration-300">
+              <h2 className="text-2xl font-bold text-pink-600 mb-4">
+                💌 Minha promessa
+              </h2>
+
+              <p className="text-base md:text-lg leading-8">
+                Prometo continuar te amando, te respeitando e fazendo de tudo
+                para ver você feliz todos os dias.
+                Quero estar ao seu lado nos momentos bons e ruins,
+                porque minha vida faz sentido com você nela.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 bg-gradient-to-r from-rose-500 to-pink-500 text-white rounded-3xl p-8 text-center shadow-2xl">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Você é minha luz ❤️
+            </h2>
+
+            <p className="text-base md:text-xl leading-8">
+              Obrigado por ser minha paz, meu sorriso diário
+              e a melhor parte da minha vida.
+            </p>
+          </div>
+
+          <div className="mt-10 text-center">
+            <button
+              onClick={() =>
+                alert("❤️ Eu te amo mais do que palavras conseguem explicar ❤️")
+              }
+              className="w-full md:w-auto bg-rose-500 hover:bg-rose-600 text-white px-8 py-4 rounded-full text-lg font-semibold shadow-xl transition duration-300"
+            >
+              Clique aqui 💖
+            </button>
+          </div>
+        </div>
+
+        <footer className="mt-8 text-center text-sm md:text-base text-gray-600">
+          Feito com ❤️ especialmente para ela.
+        </footer>
+      </div>
+    </div>
+  );
+}
